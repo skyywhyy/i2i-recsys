@@ -1,0 +1,34 @@
+{
+  "all_targets": {
+    "queries": 9977,
+    "targets": 17798,
+    "ndcg10": 0.17331103885321647,
+    "recall100": 0.42221262182785446,
+    "recall10": 0.2433760812093715
+  },
+  "known_only_sensitivity": {
+    "queries": 7441,
+    "targets": 11644,
+    "ndcg10": 0.2406728231610124,
+    "recall100": 0.6054250438256567,
+    "recall10": 0.3438567096210463
+  },
+  "queries_without_known_targets": 2536,
+  "by_history": {
+    "prior_user_event": {
+      "targets": 3273,
+      "in_100": 3069,
+      "in_10": 2245
+    },
+    "only_other_buyers": {
+      "targets": 8371,
+      "in_100": 3444,
+      "in_10": 1107
+    },
+    "no_past_event": {
+      "targets": 6154,
+      "in_100": 0,
+      "in_10": 0
+    }
+  }
+}

@@ -1,0 +1,22 @@
+# Data and generated predictions
+data/
+public_dataset*/
+*.parquet
+/answer*.csv
+
+# Local environment and build files
+.venv/
+.cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.tmp
+*.zip
+*.log
+.env
+.env.*
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

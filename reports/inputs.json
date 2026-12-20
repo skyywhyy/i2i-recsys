@@ -1,0 +1,71 @@
+{
+  "catalog": {
+    "rows": 18702097,
+    "nulls": {
+      "item_id": 0,
+      "microcat_id": 0,
+      "location_id": 0,
+      "region_id": 159493
+    }
+  },
+  "requests": {
+    "rows": 31038,
+    "nulls": {
+      "request_id": 0,
+      "user_id": 0,
+      "anchor_item_id": 0,
+      "anchor_view_offset_us": 0
+    }
+  },
+  "history": {
+    "rows": 103244454,
+    "nulls": {
+      "user_id": 0,
+      "item_id": 0,
+      "event_type": 0,
+      "event_time_offset_us": 0,
+      "microcat_id": 0,
+      "location_id": 0,
+      "region_id": 698955
+    }
+  },
+  "events": [
+    [
+      "favorite",
+      7309630,
+      -2419200000000,
+      -1000000
+    ],
+    [
+      "first_text_message",
+      1787777,
+      -2419199000000,
+      -2000000
+    ],
+    [
+      "view",
+      94147047,
+      -2419200000000,
+      -1000000
+    ]
+  ],
+  "anchors": [
+    31038,
+    31038,
+    11397,
+    0,
+    -21600000000,
+    -1000000
+  ],
+  "catalog_group_size": [
+    31038,
+    [
+      5010,
+      15662,
+      59809,
+      287760,
+      562098
+    ],
+    686971
+  ]
+}

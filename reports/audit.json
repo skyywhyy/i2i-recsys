@@ -1,0 +1,12 @@
+{
+  "answer.csv": {
+    "rows": 31038,
+    "items": 310373,
+    "bytes": 4153896,
+    "lengths": {
+      "3": 1,
+      "10": 31037
+    }
+  },
+  "violations": 0
+}

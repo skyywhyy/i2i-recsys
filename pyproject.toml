@@ -1,0 +1,16 @@
+[project]
+name = "market-i2i"
+version = "6.0.0"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+  "duckdb==2.0.1",
+  "numpy>=2.2,<2.4",
+  "numba>=0.62",
+  "lightgbm>=4.7.0",
+]
+
+[dependency-groups]
+dev = ["ruff", "pytest"]
+
+[tool.ruff]
+line-length = 108

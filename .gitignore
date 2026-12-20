@@ -2,7 +2,7 @@
 data/
 public_dataset*/
 *.parquet
-/answer*.csv
+/answer.csv
 
 # Local environment and build files
 .venv/
